@@ -4,11 +4,13 @@ Failure Index is intended to classify how software can fail and what consequence
 
 ## Development status
 
-The [adoption proposal](ADOPTION.md) includes executable, synthetic examples for duplicate-possible, recover-checkpoint, distinguish-timeout, bound-incidence. The charter below describes intended coverage. Research, protected adoption, qualification and distribution remain open.
+The [adoption proposal](ADOPTION.md) includes executable, synthetic examples for duplicate-possible, recover-checkpoint, distinguish-timeout, bound-incidence, replay-range. The charter below describes intended coverage. Research, protected adoption, qualification and distribution remain open.
 
 ## Purpose
 
 Classify how software can fail and what consequences are possible. This domain merits independent stewardship because its identities, evidence, revisions, and maintenance cadence differ from those of its neighbors. A completed index should let a reader identify the relevant subject, distinguish its variants and conditions, trace its evidence, and understand where the answer is unknown.
+
+The checkpoint example checks the first retained position. Use the separate range check to verify that the log reaches the last requested event. See [the new cases](fixtures/replay-range/cases.json).
 
 ## Information coverage
 

@@ -21,6 +21,7 @@ Compare a lost acknowledgement after commit with a rejected request before commi
 - [recover-checkpoint](fixtures/recover-checkpoint/knowledge.json) — A retained checkpoint can support replay only with a continuous log covering the required start and a compatible state format. The conflict case disputes `firstRetained`.
 - [distinguish-timeout](fixtures/distinguish-timeout/knowledge.json) — A timed-out attempt can be classified when the same attempt has exactly one definitive outcome after the deadline. Missing or conflicting events leave the cause open. The conflict case disputes `deadline`.
 - [bound-incidence](fixtures/bound-incidence/knowledge.json) — Check whether a failure count has a usable denominator. Require distinct affected requests in the same exposed cohort during the complete observation window. A zero count is admissible. The conflict case disputes `cohort`.
+- [replay-range](fixtures/replay-range/knowledge.json) — Check a nonempty range of event positions against a continuous retained log. Both endpoints are inclusive. The state format must match the retained checkpoint. The conflict case disputes `firstRetained`.
 
 The supported state models a premise inside a synthetic fixture only.
 Source is SHA-256 of the compact, sorted JSON array containing the records array

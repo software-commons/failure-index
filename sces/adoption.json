@@ -87,6 +87,23 @@
         "derived"
       ],
       "targeted_review": true
+    },
+    "replay-range": {
+      "scope_dimensions": [
+        "mode",
+        "context",
+        "trigger",
+        "first-retained",
+        "state"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
     }
   }
 }
