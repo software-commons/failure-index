@@ -1,0 +1,150 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "failure-index-fixture-duplicate-possible",
+  "edition": "0.1.0",
+  "source": "02358306ab900e9cc048d2dcb960f2ef197ba25bea5456aae053ac11360b2a1a",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "For a committed first attempt with a lost reply, retry can duplicate an effect when the retry key is missing or its exclusive retention window has elapsed.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "failure-index/duplicate-possible",
+    "edition": "0.1.0",
+    "fields": {
+      "committed": "boolean",
+      "retention": "integer"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "duplicate-possible": {
+        "kind": "rule",
+        "explanation": "For a committed first attempt with a lost reply, retry can duplicate an effect when the retry key is missing or its exclusive retention window has elapsed.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "replyLost": "boolean",
+          "delay": "integer",
+          "sameKey": "boolean"
+        },
+        "expression": {
+          "all": [
+            {
+              "field": "committed"
+            },
+            {
+              "input": "replyLost"
+            },
+            {
+              "lte": [
+                {
+                  "const": 0
+                },
+                {
+                  "input": "delay"
+                }
+              ]
+            },
+            {
+              "any": [
+                {
+                  "not": [
+                    {
+                      "input": "sameKey"
+                    }
+                  ]
+                },
+                {
+                  "lte": [
+                    {
+                      "field": "retention"
+                    },
+                    {
+                      "input": "delay"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/duplicate-possible/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/duplicate-possible/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/duplicate-possible/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "committed": {
+          "value": true,
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "retention": {
+          "value": 60,
+          "evidence": [
+            "premise"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "committed": {
+          "value": true,
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "retention": {
+          "value": 60,
+          "evidence": [
+            "conflict"
+          ]
+        }
+      }
+    }
+  ]
+}

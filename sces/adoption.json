@@ -1,0 +1,57 @@
+{
+  "policy": "SCES-1.0",
+  "policy_sha256": "14da3f31f697ab828d4a4560f060dbe511861020db54bea7bc531e20ea0855ce",
+  "repository": "software-commons/failure-index",
+  "mode": "index",
+  "predicates": {
+    "identity": {
+      "scope_dimensions": [
+        "mode",
+        "context",
+        "trigger"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "duplicate-possible": {
+      "scope_dimensions": [
+        "mode",
+        "context",
+        "trigger",
+        "committed",
+        "retention"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "recover-checkpoint": {
+      "scope_dimensions": [
+        "mode",
+        "context",
+        "trigger",
+        "first-retained",
+        "state"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    }
+  }
+}

@@ -1,0 +1,136 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "failure-index-fixture-recover-checkpoint",
+  "edition": "0.1.0",
+  "source": "3e7218c2399bc67167214b6acca599555e4a1ade8b807ee02b7722de1cf5e68f",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "A retained checkpoint can support replay only with a continuous log covering the required start and a compatible state format.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "failure-index/recover-checkpoint",
+    "edition": "0.1.0",
+    "fields": {
+      "firstRetained": "integer",
+      "state": "string"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "recover-checkpoint": {
+        "kind": "rule",
+        "explanation": "A retained checkpoint can support replay only with a continuous log covering the required start and a compatible state format.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "start": "integer",
+          "continuous": "boolean",
+          "state": "string"
+        },
+        "expression": {
+          "all": [
+            {
+              "lte": [
+                {
+                  "field": "firstRetained"
+                },
+                {
+                  "input": "start"
+                }
+              ]
+            },
+            {
+              "input": "continuous"
+            },
+            {
+              "eq": [
+                {
+                  "field": "state"
+                },
+                {
+                  "input": "state"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/recover-checkpoint/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/recover-checkpoint/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/recover-checkpoint/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "firstRetained": {
+          "value": 30,
+          "evidence": [
+            "premise"
+          ]
+        },
+        "state": {
+          "value": "s2",
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "firstRetained": {
+          "value": 30,
+          "evidence": [
+            "conflict"
+          ]
+        },
+        "state": {
+          "value": "s2",
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    }
+  ]
+}
