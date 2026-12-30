@@ -1,0 +1,196 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "failure-index-fixture-bound-incidence",
+  "edition": "0.1.0",
+  "source": "b1d5ef88927fb36be1af1be2ef02cfbba53a5c51823db3f206ff93962e121088",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "Check whether a failure count has a usable denominator. Require distinct affected requests in the same exposed cohort during the complete observation window. A zero count is admissible.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "failure-index/bound-incidence",
+    "edition": "0.1.0",
+    "fields": {
+      "cohort": "string",
+      "start": "integer",
+      "end": "integer"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "bound-incidence": {
+        "kind": "rule",
+        "explanation": "Check whether a failure count has a usable denominator. Require distinct affected requests in the same exposed cohort during the complete observation window. A zero count is admissible.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "cohort": "string",
+          "start": "integer",
+          "end": "integer",
+          "complete": "boolean",
+          "exposed": "integer",
+          "affected": "integer",
+          "distinct": "boolean"
+        },
+        "expression": {
+          "all": [
+            {
+              "eq": [
+                {
+                  "field": "cohort"
+                },
+                {
+                  "input": "cohort"
+                }
+              ]
+            },
+            {
+              "input": "complete"
+            },
+            {
+              "input": "distinct"
+            },
+            {
+              "eq": [
+                {
+                  "input": "start"
+                },
+                {
+                  "field": "start"
+                }
+              ]
+            },
+            {
+              "eq": [
+                {
+                  "input": "end"
+                },
+                {
+                  "field": "end"
+                }
+              ]
+            },
+            {
+              "lte": [
+                {
+                  "const": 1
+                },
+                {
+                  "input": "exposed"
+                }
+              ]
+            },
+            {
+              "lte": [
+                {
+                  "const": 0
+                },
+                {
+                  "input": "affected"
+                }
+              ]
+            },
+            {
+              "lte": [
+                {
+                  "input": "affected"
+                },
+                {
+                  "input": "exposed"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/bound-incidence/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/bound-incidence/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/bound-incidence/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "cohort": {
+          "value": "queue-east",
+          "evidence": [
+            "premise"
+          ]
+        },
+        "start": {
+          "value": 10,
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "end": {
+          "value": 17,
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "cohort": {
+          "value": "queue-east",
+          "evidence": [
+            "conflict"
+          ]
+        },
+        "start": {
+          "value": 10,
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "end": {
+          "value": 17,
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    }
+  ]
+}

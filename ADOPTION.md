@@ -19,6 +19,8 @@ Compare a lost acknowledgement after commit with a rejected request before commi
 
 - [duplicate-possible](fixtures/duplicate-possible/knowledge.json) — For a committed first attempt with a lost reply, retry can duplicate an effect when the retry key is missing or its exclusive retention window has elapsed. The conflict case disputes `retention`.
 - [recover-checkpoint](fixtures/recover-checkpoint/knowledge.json) — A retained checkpoint can support replay only with a continuous log covering the required start and a compatible state format. The conflict case disputes `firstRetained`.
+- [distinguish-timeout](fixtures/distinguish-timeout/knowledge.json) — A timed-out attempt can be classified when the same attempt has exactly one definitive outcome after the deadline. Missing or conflicting events leave the cause open. The conflict case disputes `deadline`.
+- [bound-incidence](fixtures/bound-incidence/knowledge.json) — Check whether a failure count has a usable denominator. Require distinct affected requests in the same exposed cohort during the complete observation window. A zero count is admissible. The conflict case disputes `cohort`.
 
 The supported state models a premise inside a synthetic fixture only.
 Source is SHA-256 of the compact, sorted JSON array containing the records array

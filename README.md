@@ -4,7 +4,7 @@ Failure Index is intended to classify how software can fail and what consequence
 
 ## Development status
 
-The [adoption proposal](ADOPTION.md) includes executable, synthetic examples for duplicate-possible, recover-checkpoint. The charter below describes intended coverage. Research, protected adoption, qualification and distribution remain open.
+The [adoption proposal](ADOPTION.md) includes executable, synthetic examples for duplicate-possible, recover-checkpoint, distinguish-timeout, bound-incidence. The charter below describes intended coverage. Research, protected adoption, qualification and distribution remain open.
 
 ## Purpose
 

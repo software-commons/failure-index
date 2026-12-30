@@ -52,6 +52,41 @@
         "derived"
       ],
       "targeted_review": true
+    },
+    "distinguish-timeout": {
+      "scope_dimensions": [
+        "mode",
+        "context",
+        "trigger",
+        "attempt",
+        "deadline"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
+    },
+    "bound-incidence": {
+      "scope_dimensions": [
+        "mode",
+        "context",
+        "trigger",
+        "cohort",
+        "start",
+        "end"
+      ],
+      "categories": [
+        "documented",
+        "normative",
+        "reported",
+        "descriptive",
+        "derived"
+      ],
+      "targeted_review": true
     }
   }
 }
