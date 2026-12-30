@@ -1,0 +1,152 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "failure-index-fixture-distinguish-timeout",
+  "edition": "0.1.0",
+  "source": "a68503d4271c9c95242849d543986deb70b4d3ae4f781d2cd6c33fcc7c5864e8",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "A timed-out attempt can be classified when the same attempt has exactly one definitive outcome after the deadline. Missing or conflicting events leave the cause open.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "failure-index/distinguish-timeout",
+    "edition": "0.1.0",
+    "fields": {
+      "attempt": "string",
+      "deadline": "integer"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "distinguish-timeout": {
+        "kind": "rule",
+        "explanation": "A timed-out attempt can be classified when the same attempt has exactly one definitive outcome after the deadline. Missing or conflicting events leave the cause open.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "attempt": "string",
+          "timedOut": "boolean",
+          "eventTick": "integer",
+          "committed": "boolean",
+          "rejected": "boolean"
+        },
+        "expression": {
+          "all": [
+            {
+              "eq": [
+                {
+                  "field": "attempt"
+                },
+                {
+                  "input": "attempt"
+                }
+              ]
+            },
+            {
+              "input": "timedOut"
+            },
+            {
+              "lt": [
+                {
+                  "field": "deadline"
+                },
+                {
+                  "input": "eventTick"
+                }
+              ]
+            },
+            {
+              "not": [
+                {
+                  "eq": [
+                    {
+                      "input": "committed"
+                    },
+                    {
+                      "input": "rejected"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/distinguish-timeout/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/distinguish-timeout/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/distinguish-timeout/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "attempt": {
+          "value": "write-7",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "deadline": {
+          "value": 8,
+          "evidence": [
+            "premise"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "attempt": {
+          "value": "write-7",
+          "evidence": [
+            "fixture"
+          ]
+        },
+        "deadline": {
+          "value": 8,
+          "evidence": [
+            "conflict"
+          ]
+        }
+      }
+    }
+  ]
+}

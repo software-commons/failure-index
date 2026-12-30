@@ -1,0 +1,58 @@
+[
+  {
+    "operation": "duplicate-possible",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "replyLost": true,
+      "delay": 70,
+      "sameKey": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "duplicate-possible",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "replyLost": true,
+      "delay": 59,
+      "sameKey": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "duplicate-possible",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "replyLost": true,
+      "delay": 60,
+      "sameKey": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "duplicate-possible",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "replyLost": true,
+      "delay": 70,
+      "sameKey": true
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  }
+]

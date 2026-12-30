@@ -1,0 +1,58 @@
+[
+  {
+    "operation": "recover-checkpoint",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "recover-checkpoint",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "continuous": false,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "recover-checkpoint",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "start": 30,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "recover-checkpoint",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "start": 35,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  }
+]

@@ -1,0 +1,254 @@
+[
+  {
+    "operation": "bound-incidence",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 10,
+      "end": 17,
+      "complete": true,
+      "exposed": 40,
+      "affected": 1,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 10,
+      "end": 17,
+      "complete": true,
+      "exposed": 0,
+      "affected": 1,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 10,
+      "end": 17,
+      "complete": true,
+      "exposed": 40,
+      "affected": 0,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "cohort": "queue-east",
+      "start": 10,
+      "end": 17,
+      "complete": true,
+      "exposed": 40,
+      "affected": 1,
+      "distinct": true
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 0,
+      "end": 0,
+      "complete": false,
+      "exposed": 0,
+      "affected": 1,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 10,
+      "end": 17,
+      "complete": true,
+      "exposed": 0,
+      "affected": 0,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 10,
+      "end": 17,
+      "complete": true,
+      "exposed": 40,
+      "affected": 40,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 10,
+      "end": 17,
+      "complete": true,
+      "exposed": 40,
+      "affected": 41,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 10,
+      "end": 17,
+      "complete": true,
+      "exposed": 40,
+      "affected": -1,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 10,
+      "end": 17,
+      "complete": false,
+      "exposed": 40,
+      "affected": 1,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 10,
+      "end": 17,
+      "complete": true,
+      "exposed": 40,
+      "affected": 1,
+      "distinct": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-west",
+      "start": 10,
+      "end": 17,
+      "complete": true,
+      "exposed": 40,
+      "affected": 1,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 11,
+      "end": 17,
+      "complete": true,
+      "exposed": 40,
+      "affected": 1,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "bound-incidence",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "cohort": "queue-east",
+      "start": 10,
+      "end": 18,
+      "complete": true,
+      "exposed": 40,
+      "affected": 1,
+      "distinct": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  }
+]

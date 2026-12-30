@@ -1,0 +1,146 @@
+[
+  {
+    "operation": "distinguish-timeout",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "attempt": "write-7",
+      "timedOut": true,
+      "eventTick": 15,
+      "committed": true,
+      "rejected": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "distinguish-timeout",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "attempt": "write-7",
+      "timedOut": true,
+      "eventTick": 15,
+      "committed": false,
+      "rejected": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "distinguish-timeout",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "attempt": "write-7",
+      "timedOut": true,
+      "eventTick": 9,
+      "committed": true,
+      "rejected": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "distinguish-timeout",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "attempt": "write-7",
+      "timedOut": true,
+      "eventTick": 15,
+      "committed": true,
+      "rejected": false
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "distinguish-timeout",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "attempt": "write-7",
+      "timedOut": true,
+      "eventTick": 15,
+      "committed": false,
+      "rejected": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "distinguish-timeout",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "attempt": "write-7",
+      "timedOut": true,
+      "eventTick": 15,
+      "committed": true,
+      "rejected": true
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "distinguish-timeout",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "attempt": "write-7",
+      "timedOut": true,
+      "eventTick": 8,
+      "committed": true,
+      "rejected": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "distinguish-timeout",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "attempt": "write-7",
+      "timedOut": false,
+      "eventTick": 15,
+      "committed": true,
+      "rejected": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "distinguish-timeout",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "attempt": "write-8",
+      "timedOut": true,
+      "eventTick": 15,
+      "committed": true,
+      "rejected": false
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  }
+]

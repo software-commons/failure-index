@@ -1,0 +1,158 @@
+{
+  "contract": "software-commons/1.0",
+  "dataset": "failure-index-fixture-replay-range",
+  "edition": "0.1.0",
+  "source": "bf8bec2b1655c4f97f3388f72189f539149be2f09600812c7e97fcfe09df9682",
+  "requires": [
+    "rule"
+  ],
+  "coverage": {
+    "scope": "Check a nonempty range of event positions against a continuous retained log. Both endpoints are inclusive. The state format must match the retained checkpoint.",
+    "limitations": [
+      "Synthetic assumptions only. No real subject or release."
+    ],
+    "exclusions": {
+      "certification": "No qualified evidence or peer releases."
+    }
+  },
+  "schema": {
+    "id": "failure-index/replay-range",
+    "edition": "0.1.0",
+    "fields": {
+      "firstRetained": "integer",
+      "state": "string"
+    }
+  },
+  "rules": {
+    "edition": "0.1.0",
+    "operations": {
+      "replay-range": {
+        "kind": "rule",
+        "explanation": "Check a nonempty range of event positions against a continuous retained log. Both endpoints are inclusive. The state format must match the retained checkpoint.",
+        "evidence": [
+          "fixture"
+        ],
+        "output": "boolean",
+        "inputs": {
+          "start": "integer",
+          "through": "integer",
+          "lastRetained": "integer",
+          "continuous": "boolean",
+          "state": "string"
+        },
+        "expression": {
+          "all": [
+            {
+              "lte": [
+                {
+                  "field": "firstRetained"
+                },
+                {
+                  "input": "start"
+                }
+              ]
+            },
+            {
+              "lte": [
+                {
+                  "input": "start"
+                },
+                {
+                  "input": "through"
+                }
+              ]
+            },
+            {
+              "lte": [
+                {
+                  "input": "through"
+                },
+                {
+                  "input": "lastRetained"
+                }
+              ]
+            },
+            {
+              "input": "continuous"
+            },
+            {
+              "eq": [
+                {
+                  "field": "state"
+                },
+                {
+                  "input": "state"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  },
+  "evidence": {
+    "fixture": {
+      "revision": "1",
+      "locator": "synthetic/replay-range/fixture",
+      "status": "supported"
+    },
+    "premise": {
+      "revision": "1",
+      "locator": "synthetic/replay-range/premise",
+      "status": "supported"
+    },
+    "conflict": {
+      "revision": "1",
+      "locator": "synthetic/replay-range/conflict",
+      "status": "conflicting"
+    }
+  },
+  "records": [
+    {
+      "id": "premise",
+      "label": "premise",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "firstRetained": {
+          "value": 30,
+          "evidence": [
+            "premise"
+          ]
+        },
+        "state": {
+          "value": "s2",
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    },
+    {
+      "id": "conflict",
+      "label": "conflict",
+      "aliases": [],
+      "links": [],
+      "evidence": [
+        "fixture"
+      ],
+      "facts": {
+        "firstRetained": {
+          "value": 30,
+          "evidence": [
+            "conflict"
+          ]
+        },
+        "state": {
+          "value": "s2",
+          "evidence": [
+            "fixture"
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,258 @@
+[
+  {
+    "operation": "replay-range",
+    "case": "positive",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "through": 38,
+      "lastRetained": 40,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "through": 38,
+      "lastRetained": 37,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "through": 38,
+      "lastRetained": 38,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "conflict",
+    "inputs": {
+      "id": "conflict",
+      "start": 35,
+      "through": 38,
+      "lastRetained": 40,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "conflicting",
+      "value": null
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "start": 29,
+      "through": 38,
+      "lastRetained": 40,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "start": 30,
+      "through": 38,
+      "lastRetained": 40,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "start": 30,
+      "through": 30,
+      "lastRetained": 30,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "through": 35,
+      "lastRetained": 34,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "through": 35,
+      "lastRetained": 35,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "start": 40,
+      "through": 40,
+      "lastRetained": 40,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "through": 34,
+      "lastRetained": 40,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "through": 38,
+      "lastRetained": 40,
+      "continuous": false,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "through": 38,
+      "lastRetained": 40,
+      "continuous": true,
+      "state": "s3"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "through": 38,
+      "lastRetained": 29,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "boundary",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "through": 40,
+      "lastRetained": 40,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": true
+    }
+  },
+  {
+    "operation": "replay-range",
+    "case": "negative",
+    "inputs": {
+      "id": "premise",
+      "start": 35,
+      "through": 41,
+      "lastRetained": 40,
+      "continuous": true,
+      "state": "s2"
+    },
+    "expect": {
+      "status": "unqualified",
+      "value": false
+    }
+  }
+]
