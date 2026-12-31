@@ -1,0 +1,13 @@
+{
+  "operation": "post-42",
+  "deadline": "premise",
+  "outcomes": [
+    {"operation": "post-42", "attempt": "write-7", "tick": 9, "result": "committed"}
+  ],
+  "reply": "lost",
+  "retry": {"operation": "post-42", "key": "same", "delay": 60, "retention": "premise"},
+  "replay": {
+    "start": 35, "through": 38, "lastRetained": 37,
+    "continuous": true, "state": "s2", "firstRetained": "premise"
+  }
+}

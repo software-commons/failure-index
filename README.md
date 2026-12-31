@@ -6,6 +6,14 @@ Failure Index is intended to classify how software can fail and what consequence
 
 The [adopted review process](ADOPTION.md) includes executable, synthetic examples for duplicate-possible, recover-checkpoint, distinguish-timeout, bound-incidence, replay-range. The charter below describes intended coverage. Scientific review, qualification and distribution remain open.
 
+## Did the timed-out write commit?
+
+A late rejection and a late commit both tell us how the attempt ended.
+Only the commit supplies the first premise of the duplicate check.
+[Reconstruct one synthetic timeout](examples/attempt.md) and see how
+the answer changes when a report is missing, the key expires or the
+log ends before the requested event.
+
 ## Try the replay check
 
 A reader asks for events 35 to 38. The log starts at 30 but stops
