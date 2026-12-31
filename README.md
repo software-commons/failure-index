@@ -6,6 +6,14 @@ Failure Index is intended to classify how software can fail and what consequence
 
 The [adopted review process](ADOPTION.md) includes executable, synthetic examples for duplicate-possible, recover-checkpoint, distinguish-timeout, bound-incidence, replay-range. The charter below describes intended coverage. Scientific review, qualification and distribution remain open.
 
+## Try the replay check
+
+A reader asks for events 35 to 38. The log starts at 30 but stops
+at 37. [Compare the two checks](examples/README.md) and see what
+changes when the last event arrives. The same offline example
+separates an observed symptom, a possible duplicate and a count
+with no usable denominator. All inputs are synthetic.
+
 ## Purpose
 
 Classify how software can fail and what consequences are possible. This domain merits independent stewardship because its identities, evidence, revisions, and maintenance cadence differ from those of its neighbors. A completed index should let a reader identify the relevant subject, distinguish its variants and conditions, trace its evidence, and understand where the answer is unknown.
