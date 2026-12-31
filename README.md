@@ -6,6 +6,13 @@ Failure Index is intended to classify how software can fail and what consequence
 
 The [adopted review process](ADOPTION.md) includes executable, synthetic examples for duplicate-possible, recover-checkpoint, distinguish-timeout, bound-incidence, replay-range. The charter below describes intended coverage. Scientific review, qualification and distribution remain open.
 
+## How can we check the source lists?
+
+[Reproduce the first study inventory](research/study.md) for one year
+of monthly availability reports and one recovery test directory. Check
+which inputs match. Keep mentions, original events, test definitions
+and observed runs separate.
+
 ## Do three accounts describe three failures?
 
 [Screen a local incident inventory](research/catalog.md). Group duplicate

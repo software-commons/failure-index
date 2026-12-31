@@ -1,0 +1,363 @@
+{
+  "study": "FA-R1",
+  "cutoff": "2026-12-31",
+  "monthly_reports": [
+    {
+      "month": "2022-01",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-january-2022/",
+      "page_sha256": "1b0f6808d6fa4b5da70b630d38ac949fad947d191b282ad5b926d69618464079"
+    },
+    {
+      "month": "2022-02",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-february-2022/",
+      "page_sha256": "9b13f9e685d70034fb8ab3037d7b59514eb5a91ff60bde3b3fb87ae7862002f3"
+    },
+    {
+      "month": "2022-03",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-march-2022/",
+      "page_sha256": "ddfefe1916174a7bed08ad3c7498df270f7416c5995ceed38c76dcd577aa9e1a"
+    },
+    {
+      "month": "2022-04",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-april-2022/",
+      "page_sha256": "9e5067c1287748fef0c05e0e857c6a3fd1d307192e3f51898233c7f42a4aaabf"
+    },
+    {
+      "month": "2022-05",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-may-2022/",
+      "page_sha256": "088b3dcad6076926d1e46c6f5859d44f300f388ab5677b5060eb1072ecb2304b"
+    },
+    {
+      "month": "2022-06",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-june-2022/",
+      "page_sha256": "520d98f664afe15861a635c90fabb80ff6051d68781dc01e765dc69942ce861a"
+    },
+    {
+      "month": "2022-07",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-july-2022/",
+      "page_sha256": "2c51102317e9002a59bd6a250e6970eb1808ce967f6fade1aad53535199b5a31"
+    },
+    {
+      "month": "2022-08",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-august-2022/",
+      "page_sha256": "1fd05df06e3fbe6dfb8a0b0b819ce36120a013916da30d05a1a993f72f8d3572"
+    },
+    {
+      "month": "2022-09",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-september-2022/",
+      "page_sha256": "a13ef9bd1e3569712947c4f438bc27563bc082033029403befa33dac20538a63"
+    },
+    {
+      "month": "2022-10",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-october-2022/",
+      "page_sha256": "e42b40e0f0ce93ffcbdd6b3610950b2ddb90e1419383f0d2428fd76abe8f75bf"
+    },
+    {
+      "month": "2022-11",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2022/",
+      "page_sha256": "4538ed2ab32ed2831e237f594fbf521f697998ed60f5b193080603bf2a8551f8"
+    },
+    {
+      "month": "2022-12",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-december-2022/",
+      "page_sha256": "527e2484dc20f89b57024d32b9120c7ab67c7506b678f4e799a02aa700e87714"
+    }
+  ],
+  "recovery": {
+    "tag": "REL_16_0",
+    "commit": "c372fbbd8e911f2412b80a8c39d7079366565d67",
+    "tar": "https://ftp.postgresql.org/pub/source/v16.0/postgresql-16.0.tar.bz2",
+    "size": 24528207,
+    "sha256": "df9e823eb22330444e1d48e52cc65135a652a6fdb3ce325e3f08549339f51b99",
+    "prefix": "postgresql-16.0/src/test/recovery/",
+    "files": [
+      {
+        "path": ".gitignore",
+        "size": 38,
+        "sha256": "2ceb3a8ee569a3b3e58b25bf859ccc25f9f4c1b6ada6fbec832875b8d1586f48",
+        "blob": "871e943d50e1af776ea4aae0e553a4869b7a2f04",
+        "role": "support"
+      },
+      {
+        "path": "Makefile",
+        "size": 801,
+        "sha256": "7aa55dc857f745b22c776352e0fb8e4ea24f71e2aeed4a0d68607ff045b8b61a",
+        "blob": "c60314d195573b94936b8025a687bb8c3ced448d",
+        "role": "support"
+      },
+      {
+        "path": "README",
+        "size": 1066,
+        "sha256": "755113d38406a866a1b59d16851b446f247fc03fc90e3746ff8c4f8d7714f960",
+        "blob": "896df0ad05b436a023da9aab7138a37b90db9fae",
+        "role": "support"
+      },
+      {
+        "path": "meson.build",
+        "size": 1507,
+        "sha256": "95c8fc87d7045063a7cc0f30d091968076129faf7734d91c061b91b546008ac9",
+        "blob": "e7328e489442015919d84df710646c0dcbe57b77",
+        "role": "support"
+      },
+      {
+        "path": "t/001_stream_rep.pl",
+        "size": 21515,
+        "sha256": "a979ca7ff8a3d11bbb5aee642fd505a3d50cb97e19bdfd981d19a1c24f4e2570",
+        "blob": "0c72ba094415c5e2d8e3e1287eb814a2f5b4d634",
+        "role": "script"
+      },
+      {
+        "path": "t/002_archiving.pl",
+        "size": 5509,
+        "sha256": "d50d8951ac1ff2db174a1e9a799aa0278dd271df5ac8199bc945b02d27168177",
+        "blob": "48e00f9e2963743c4c5778e992f7fa5eadffec2a",
+        "role": "script"
+      },
+      {
+        "path": "t/003_recovery_targets.pl",
+        "size": 6353,
+        "sha256": "e7b85746e3dbbcb391b919fac91e27dd60ad2583b8203dadbbde121840d0253c",
+        "blob": "e882ce20773574eeb2c08508d3a637e56a28667c",
+        "role": "script"
+      },
+      {
+        "path": "t/004_timeline_switch.pl",
+        "size": 3357,
+        "sha256": "acadc1a894f5e6ce982b66d824b6c17c1d444bd6c925a760200954ae50dea041",
+        "blob": "edaef918454b489cf3f2535d78b3ac3450eb74ab",
+        "role": "script"
+      },
+      {
+        "path": "t/005_replay_delay.pl",
+        "size": 4474,
+        "sha256": "3ab489914d26d88d567b5c0fad7e325c14e12af78acabc3b273e36813b1d380a",
+        "blob": "8fadca4204597c770b54cb1ac4405467b198ccef",
+        "role": "script"
+      },
+      {
+        "path": "t/006_logical_decoding.pl",
+        "size": 9895,
+        "sha256": "ecc20a1949c274fdc0204757f35b2392b89f6d14fc6d751ef4b9010b36718e5d",
+        "blob": "5025d65b1b4c9291a38dbbb6431a73b4e10679a6",
+        "role": "script"
+      },
+      {
+        "path": "t/007_sync_rep.pl",
+        "size": 7285,
+        "sha256": "5ea5575b533665bce2c0f8d82fb98069ef7b0b1a5f99051046bd2ebac7449e3f",
+        "blob": "2026af07021aadf0ef7318eccb9a6b2dd3a630dd",
+        "role": "script"
+      },
+      {
+        "path": "t/008_fsm_truncation.pl",
+        "size": 2785,
+        "sha256": "46120d485ff9864695fe6b068bf02e54d8abc9ccad45f6d2786a5c30a33f2c0e",
+        "blob": "acac0a0a55d87ce19de82929230d764a62147ec8",
+        "role": "script"
+      },
+      {
+        "path": "t/009_twophase.pl",
+        "size": 16166,
+        "sha256": "e260a867c1beb688f1b80017b01511c171bbaeb6635080bcc746d88c3f845099",
+        "blob": "e1273fd0f1204fdabf01cd379ecb5bd400f7e3d6",
+        "role": "script"
+      },
+      {
+        "path": "t/010_logical_decoding_timelines.pl",
+        "size": 7038,
+        "sha256": "ac3270fbae9649e82c67370de1a9efeb3f425257fde43b037bb42fc99a6b2f1e",
+        "blob": "6fbbeedde3b06875f2291d79b7908e3ae4ecce58",
+        "role": "script"
+      },
+      {
+        "path": "t/012_subtransactions.pl",
+        "size": 6118,
+        "sha256": "a289d82c8f4f608089ac2830f3bc9ebfe862ef4e3f75d056ba63b1465fd60aaa",
+        "blob": "91ae79dd5144c88cfc74ef3678cb38ddf443d50a",
+        "role": "script"
+      },
+      {
+        "path": "t/013_crash_restart.pl",
+        "size": 7553,
+        "sha256": "4b7efe155e5c4c706a26e5c3121e144d422a73533dde676712cd8f6b457d5dd3",
+        "blob": "ce57792f3128c83ab3edfd9fe2cc2dd03b2ccc38",
+        "role": "script"
+      },
+      {
+        "path": "t/014_unlogged_reinit.pl",
+        "size": 5068,
+        "sha256": "21d4b9e799a93696e5c46a5873f30e5f34fde7b07b964eccda4526fcb807c879",
+        "blob": "3591b3309e691aa211ef48bc820bd80faa690a6e",
+        "role": "script"
+      },
+      {
+        "path": "t/015_promotion_pages.pl",
+        "size": 3187,
+        "sha256": "7e3f620141a8548d9d9811bcddf1a3f4267ec0abf9df93982d20ef73a0ebd2ab",
+        "blob": "271c93aa8b40bb33c093fd68cdf208918d4de9f5",
+        "role": "script"
+      },
+      {
+        "path": "t/016_min_consistency.pl",
+        "size": 5037,
+        "sha256": "26fdbb318909f64cc299ba27cd2a6d6a165df6367281087d34e853d218ebe4bb",
+        "blob": "81f7a43c079e8c287f22b90f25f87113d9ed780a",
+        "role": "script"
+      },
+      {
+        "path": "t/017_shm.pl",
+        "size": 6094,
+        "sha256": "2de271af3c77eb1a4be5b858571d227823c9194413a95fc8c4ff46fc68e084c0",
+        "blob": "74359e0e3882fd79c4eb85727839263c6ff3558b",
+        "role": "script"
+      },
+      {
+        "path": "t/018_wal_optimize.pl",
+        "size": 13059,
+        "sha256": "d31339ced2ba1477b130db19281c66e83663c1285aa5e9442812bc716cfd23b0",
+        "blob": "1d613eaede4db7ad3ba6ec96db0ce4b2d7010800",
+        "role": "script"
+      },
+      {
+        "path": "t/019_replslot_limit.pl",
+        "size": 13868,
+        "sha256": "cf6eb8d812c1fabe2965190095ffe802eae69cd4ad67f47b5e1b3dbae7493642",
+        "blob": "33e50ad933be2da588015529ace048a736a7ba9d",
+        "role": "script"
+      },
+      {
+        "path": "t/020_archive_status.pl",
+        "size": 10006,
+        "sha256": "c3ed4363cca549f965547cb77f13b6d1459c3e86a88b4c2abe0859e4ecba691d",
+        "blob": "fa24153d4b98bd6d7409f4d0aa17cf77f5b75df2",
+        "role": "script"
+      },
+      {
+        "path": "t/021_row_visibility.pl",
+        "size": 5333,
+        "sha256": "e07133bab6e37936761ab3daac45f6ed48c559019808a8effc141e5b6fa65264",
+        "blob": "52a6a3509c216feb7e8aca1992667f787a1a95bd",
+        "role": "script"
+      },
+      {
+        "path": "t/022_crash_temp_files.pl",
+        "size": 7569,
+        "sha256": "efca8125180c2de2879fa44b29f086ba368ea10c34727fccec2e082db9fde35b",
+        "blob": "14fd8bfc7fcb1418a6c7e74f674463121d412a3f",
+        "role": "script"
+      },
+      {
+        "path": "t/023_pitr_prepared_xact.pl",
+        "size": 3070,
+        "sha256": "a143e29d8f889929719c28ad4b78e8c9b0af276af20e36205586f6ce6cc2bb40",
+        "blob": "a8cdf4efdd4861b5b4936b7f1c85ceb0847316ef",
+        "role": "script"
+      },
+      {
+        "path": "t/024_archive_recovery.pl",
+        "size": 3343,
+        "sha256": "1e52421a8a3058c0b0b570f5ff696f4a75ffcb1072d203b378f07816aad7d25d",
+        "blob": "d594332b18d19b2f82a2bc8dc29caa277c322af7",
+        "role": "script"
+      },
+      {
+        "path": "t/025_stuck_on_old_timeline.pl",
+        "size": 4170,
+        "sha256": "843b9062fda6538fb50d3394b21b5d0c26c0efaa0d633060312559cb47c2d64c",
+        "blob": "91309030df9b449b158ac540032a8f0a51389f6c",
+        "role": "script"
+      },
+      {
+        "path": "t/026_overwrite_contrecord.pl",
+        "size": 3510,
+        "sha256": "e05b550f7b074f216f3c875894c594b6a1e3accae58b747c3ffbca4cc17fcba7",
+        "blob": "fad1811ca8d784e59f2bfaf59ef195ffa1022017",
+        "role": "script"
+      },
+      {
+        "path": "t/027_stream_regress.pl",
+        "size": 4712,
+        "sha256": "1890618be4bfdc543bfc43ca979036532651d4c87a3fe1cdebede584134c5b6d",
+        "blob": "f2f4e77626fd3f601c0f9c65027dfeba6d3ab277",
+        "role": "script"
+      },
+      {
+        "path": "t/028_pitr_timelines.pl",
+        "size": 6381,
+        "sha256": "f2837c435a1a26df957bc0bc3f96b3717c85726008596a69c763fa01c11cf728",
+        "blob": "bb29a2d378c58be7279baa11d9d929010e6ce5df",
+        "role": "script"
+      },
+      {
+        "path": "t/029_stats_restart.pl",
+        "size": 9090,
+        "sha256": "e1674c690a755930e51268f15d724f6a85d584ad8cb31895cbb861c947b7976c",
+        "blob": "742bd57e2898da9e566c2027738f9d00214be59d",
+        "role": "script"
+      },
+      {
+        "path": "t/030_stats_cleanup_replica.pl",
+        "size": 5975,
+        "sha256": "4f63f0d7e57cbe8ce572f09800ee1f82c20c88304834f2a62eb45e4876f65b78",
+        "blob": "51495aebcd74c4a9cc2c51eb6a96d230ff83a0fc",
+        "role": "script"
+      },
+      {
+        "path": "t/031_recovery_conflict.pl",
+        "size": 10010,
+        "sha256": "d353100ab4fcccc7daf67fb0181d078e7cdfe93c4d19b5ca3c1b7d5ec8edd94f",
+        "blob": "b3e7972599be7d4a4307087278bcbd75f6d24286",
+        "role": "script"
+      },
+      {
+        "path": "t/032_relfilenode_reuse.pl",
+        "size": 7571,
+        "sha256": "991f2e8c4c83e1d3d32872b3b183edd3a6e12e49273d9c2643447e0a69b2a208",
+        "blob": "3bc2db1a4f3d24d53e043d57d153f44f39500214",
+        "role": "script"
+      },
+      {
+        "path": "t/033_replay_tsp_drops.pl",
+        "size": 4942,
+        "sha256": "0f8b494f5f3d47d09ac7d2755066ef040837833b1432d516bf0f000072133800",
+        "blob": "af97ed9f70ad4abd1594556fe5b05fd79bfd00d6",
+        "role": "script"
+      },
+      {
+        "path": "t/034_create_database.pl",
+        "size": 1445,
+        "sha256": "0ac71ae6d3ae95c6dadb5027afeb6ec4e0473cec6418de5d31bdf661b9f7f674",
+        "blob": "ed562bba25152e2836dd0f44d5f708d2a40f9f9c",
+        "role": "script"
+      },
+      {
+        "path": "t/035_standby_logical_decoding.pl",
+        "size": 31559,
+        "sha256": "f7f1bca4f9b656dd177b351f058ac861ada6166a9aa390fddd82d15bf241337f",
+        "blob": "480e6d6caa5e8dd30e6e09bb8281a2ae6ae4a332",
+        "role": "script"
+      },
+      {
+        "path": "t/036_truncated_dropped.pl",
+        "size": 3686,
+        "sha256": "05f4702e0ed75a1e4c886c4efe527cb10c02d46e2b19289f2ffaf9f81333b857",
+        "blob": "2d5339d9d8d99ef0936fc98bddf4f136551f9cd6",
+        "role": "script"
+      },
+      {
+        "path": "t/037_invalid_database.pl",
+        "size": 4278,
+        "sha256": "62efc5b1b11072409f5cc35de4c25df598ff3956ef5d984220c620123b09b3e5",
+        "blob": "29b9bb6977c12c9bc0ab9c3d0ed4684ff172b40b",
+        "role": "script"
+      },
+      {
+        "path": "t/cp_history_files",
+        "size": 238,
+        "sha256": "8eb03e5e4f7c80d5819a9de1a08e3ee3c7ad304912653045a82f0e2ac2ea8938",
+        "blob": "cfeea41e5b918ed51fe62878558c2f5401de4e32",
+        "role": "support"
+      }
+    ]
+  }
+}
