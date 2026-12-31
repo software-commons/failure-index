@@ -126,6 +126,23 @@ class CatalogTests(unittest.TestCase):
         with patch.object(catalog, "VERSION", "2.0"), self.assertRaises(ValueError):
             catalog.screen(packet)
 
+    def test_cli_rejects_repeated_options(self):
+        cmd = [sys.executable, "-B", "-m", "research.catalog"]
+        packet = catalog.example()
+        pin = catalog.screen(packet)["input_sha256"]
+        wrong = "0" * 64
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "packet.json"
+            path.write_bytes(encode(packet))
+            for flags in (["--example", "--example"],
+                          ["--expect", wrong, path, "--expect=" + pin],
+                          [path, "--expect", pin, "--expect", wrong],
+                          [path, "--expect", pin, "--expect", pin]):
+                with self.subTest(flags=flags):
+                    result = subprocess.run([*cmd, *flags], capture_output=True, timeout=30)
+                    self.assertEqual((result.returncode, result.stdout), (2, b""))
+                    self.assertIn(b"only once", result.stderr)
+
     def test_cli(self):
         cmd = [sys.executable, "-B", "-m", "research.catalog"]
         sample = subprocess.check_output([*cmd, "--example"], timeout=30)

@@ -163,19 +163,21 @@ def main():
     cli = argparse.ArgumentParser(description=__doc__, allow_abbrev=False)
     choice = cli.add_mutually_exclusive_group(required=True)
     choice.add_argument("file", type=Path, nargs="?")
-    choice.add_argument("--example", action="store_true", help="emit the fictional input packet")
-    cli.add_argument("--expect", help="require the previously recorded normalized input SHA-256")
+    choice.add_argument("--example", action="count", help="emit the fictional input packet")
+    cli.add_argument("--expect", action="append", help="require the previously recorded normalized input SHA-256")
     args = cli.parse_args()
     try:
         if args.example:
+            require(args.example == 1, "Supply --example only once")
             require(args.expect is None, "--expect requires an input file")
             output = example()
         else:
+            require(args.expect is None or len(args.expect) == 1, "Supply --expect only once")
             require(args.file.is_file(), "Supply a regular file")
             with args.file.open("rb") as stream:
                 raw = stream.read(LIMIT + 1)
             require(len(raw) <= LIMIT, "Input exceeds 1 MiB")
-            output = screen(parse(raw), args.expect)
+            output = screen(parse(raw), args.expect[0] if args.expect else None)
     except (OSError, ValueError) as exc:
         cli.error(str(exc))
     sys.stdout.buffer.write(encode(output))

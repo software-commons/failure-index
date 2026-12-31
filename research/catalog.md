@@ -17,6 +17,9 @@ python -B -m research.catalog invented.json
 python -B -m research.catalog invented.json --expect ed924fe181da4e99710c11b70c5ca14072c5198b244084e80b05e6729a90cbf3
 ```
 
+Supply `--example` or a filename. With a file, `--expect` is optional.
+Repeated options are rejected even when the digests match.
+
 The example contains eight invented leads and four invented source
 revisions. Each digest identifies a fictional token. No source was
 acquired. Six leads form three groups on 6 January 2000.
