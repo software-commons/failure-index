@@ -6,6 +6,13 @@ Failure Index is intended to classify how software can fail and what consequence
 
 The [adopted review process](ADOPTION.md) includes executable, synthetic examples for duplicate-possible, recover-checkpoint, distinguish-timeout, bound-incidence, replay-range. The charter below describes intended coverage. Scientific review, qualification and distribution remain open.
 
+## Do three accounts describe three failures?
+
+[Screen a local incident inventory](research/catalog.md). Group duplicate
+accounts by original event, failure mode and recovery branch. Keep the
+fault experiment separate and inspect why the accounts still disagree.
+The example is fictional. The tool makes no admission or incidence claim.
+
 ## Did the timed-out write commit?
 
 A late rejection and a late commit both tell us how the attempt ended.
